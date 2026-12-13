@@ -23,7 +23,5 @@
 
 این فقط یک بازی نیست؛ هر پرونده تلاش می‌کند تو را در موقعیتی قرار دهد که میان قانون ، اخلاق و انسانیت تصمیم بگیری
 
-<a href="https://cafebazaar.ir/app/javdanfard.ir.ghezavat">
-  <img src="https://img.shields.io/badge/Download-کافه_بازار-green?style=for-the-badge">
-</a>
+[![Download on Cafe Bazaar](https://img.shields.io/badge/Download-Cafe%20Bazaar-00A86B?style=for-the-badge)](https://cafebazaar.ir/app/javdanfard.ir.ghezavat)
 
